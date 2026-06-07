@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+requests
+flask
+urllib3
+psutil
+gunicorn
